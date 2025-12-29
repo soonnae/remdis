@@ -105,7 +105,7 @@ class RemdisModule:
     def createIU(self, body, exchange, update_type):
         iu = {}
         iu['timestamp'] = time.time()
-        iu['id'] = str(uuid.uuid1())
+        iu['id'] = str(uuid.uuid4())
         iu['producer'] = str(self.__class__.__name__)
         iu['update_type'] = str(update_type)
         #iu['data_type'] = data_type
